@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Aqu'silog</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ========================================
+     HEADER
+======================================== -->
+
+<header class="header">
+
+
+    <a href="index.html" class="logo">
+
+        🍳 AQU'SILOG
+
+    </a>
+
+
+
+    <nav>
+
+
+        <a href="index.html">
+
+            Home
+
+        </a>
+
+
+
+        <a
+            href="menu.html"
+            class="active">
+
+            Menu
+
+        </a>
+
+
+
+        <a href="checkout.html">
+
+            🛒 Cart
+
+            <span id="cartCount">
+
+                0
+
+            </span>
+
+        </a>
+
+
+
+        <!-- ADMIN LOGIN -->
+
+        <a
+            href="admin-login.html"
+            class="admin-link">
+
+            🔐 Admin
+
+        </a>
+
+
+    </nav>
+
+
+</header>
+
+
+
+
+<!-- ========================================
+     MENU
+======================================== -->
+
+<main class="section">
+
+
+    <!-- MENU HEADER -->
+
+    <div class="menu-heading">
+
+
+        <div>
+
+
+            <span class="tag">
+
+                OUR MENU
+
+            </span>
+
+
+            <h1>
+
+                Choose Your Favorites
+
+            </h1>
+
+
+            <p>
+
+                Select your food and add it to your cart.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- CART / CHECKOUT BUTTON -->
+
+        <a
+            href="checkout.html"
+            class="btn">
+
+            🛒 View Cart & Checkout →
+
+        </a>
+
+
+    </div>
+
+
+
+
+    <!-- ========================================
+         CATEGORY BUTTONS
+    ========================================= -->
+
+    <div class="categories">
+
+
+        <button
+            type="button"
+            class="category active"
+            onclick="filterMenu('all', this)">
+
+            All
+
+        </button>
+
+
+
+        <button
+            type="button"
+            class="category"
+            onclick="filterMenu('wings', this)">
+
+            Wings & Bites
+
+        </button>
+
+
+
+        <button
+            type="button"
+            class="category"
+            onclick="filterMenu('meals', this)">
+
+            Meals
+
+        </button>
+
+
+
+        <button
+            type="button"
+            class="category"
+            onclick="filterMenu('snacks', this)">
+
+            Snacks & Add-ons
+
+        </button>
+
+
+    </div>
+
+
+
+
+    <!-- ========================================
+         MENU ITEMS
+    ========================================= -->
+
+    <div
+        class="menu-grid"
+        id="menuGrid">
+
+    </div>
+
+
+
+
+    <!-- ========================================
+         BOTTOM CHECKOUT
+    ========================================= -->
+
+    <div class="menu-checkout">
+
+
+        <div>
+
+
+            <strong>
+
+                Ready to order?
+
+            </strong>
+
+
+            <span>
+
+                Review your items and complete your order.
+
+            </span>
+
+
+        </div>
+
+
+
+        <a
+            href="checkout.html"
+            class="btn">
+
+            🛒 Complete Your Order →
+
+        </a>
+
+
+    </div>
+
+
+</main>
+
+
+
+
+<!-- ========================================
+     FOOTER
+======================================== -->
+
+<footer>
+
+    © 2026 Aqu'silog • Online Ordering
+
+</footer>
+
+
+
+
+<!-- ========================================
+     JAVASCRIPT
+======================================== -->
+
+<script src="js/app.js"></script>
+
+
+<script>
+
+    displayMenu();
+
+</script>
+
+
+</body>
+
+</html>

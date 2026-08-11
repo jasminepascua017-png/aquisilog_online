@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Aqusilog | Online Ordering</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ========================================
+     HEADER
+======================================== -->
+
+<header class="header">
+
+
+    <a href="index.html" class="logo">
+
+        🍳 AQU'SILOG
+
+    </a>
+
+
+
+    <nav>
+
+
+        <a
+            href="index.html"
+            class="active">
+
+            Home
+
+        </a>
+
+
+        <a href="menu.html">
+
+            Menu
+
+        </a>
+
+
+        <a href="checkout.html">
+
+            🛒 Cart
+
+            <span id="cartCount">
+
+                0
+
+            </span>
+
+        </a>
+
+
+        <!-- ADMIN LOGIN -->
+
+        <a
+            href="admin-login.html"
+            class="admin-link">
+
+            🔐 Admin
+
+        </a>
+
+
+    </nav>
+
+
+</header>
+
+
+
+
+<main>
+
+
+    <!-- ========================================
+         HERO
+    ========================================= -->
+
+    <section class="hero">
+
+
+        <div class="hero-content">
+
+
+            <span class="tag">
+
+                ONLINE ORDERING
+
+            </span>
+
+
+            <h1>
+
+                Good Food.
+
+                <span>
+
+                    Good Mood.
+
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Order your favorite wings, snacks,
+                meals and rice from Aqu'silog.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+
+                <a
+                    href="menu.html"
+                    class="btn">
+
+                    Order Now →
+
+                </a>
+
+
+                <a
+                    href="#favorites"
+                    class="btn-outline">
+
+                    View Favorites
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="hero-image">
+
+
+            <div class="food-circle">
+
+                🍗
+
+            </div>
+
+
+            <div class="floating-card card-one">
+
+                ⭐ Customer Favorite
+
+                <strong>
+
+                    Buffalo Wings
+
+                </strong>
+
+            </div>
+
+
+            <div class="floating-card card-two">
+
+                ₱125
+
+                <small>
+
+                    Starting Price
+
+                </small>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- ========================================
+         FAVORITES
+    ========================================= -->
+
+    <section
+        class="section"
+        id="favorites">
+
+
+        <div class="section-title">
+
+
+            <div>
+
+                <span class="tag">
+
+                    CUSTOMER FAVORITES
+
+                </span>
+
+
+                <h2>
+
+                    Popular Orders
+
+                </h2>
+
+            </div>
+
+
+            <a href="menu.html">
+
+                See All →
+
+            </a>
+
+
+        </div>
+
+
+
+        <div class="food-grid">
+
+
+            <!-- BUFFALO WINGS -->
+
+            <div class="food-card">
+
+
+                <div class="food-image">
+
+                    🍗
+
+                </div>
+
+
+                <h3>
+
+                    Buffalo Wings
+
+                </h3>
+
+
+                <p>
+
+                    Small ₱125 • Medium ₱175 • Large ₱225
+
+                </p>
+
+
+                <button
+                    class="btn small"
+                    onclick="addToCart('Buffalo Wings',125,'S')">
+
+                    Add to Cart
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- FRIES -->
+
+            <div class="food-card">
+
+
+                <div class="food-image">
+
+                    🍟
+
+                </div>
+
+
+                <h3>
+
+                    Fries
+
+                </h3>
+
+
+                <p>
+
+                    Small ₱50 • Medium ₱100 • Large ₱150
+
+                </p>
+
+
+                <button
+                    class="btn small"
+                    onclick="addToCart('Fries',50,'S')">
+
+                    Add to Cart
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- BBQ RIBS -->
+
+            <div class="food-card">
+
+
+                <div class="food-image">
+
+                    🍖
+
+                </div>
+
+
+                <h3>
+
+                    BBQ Ribs
+
+                </h3>
+
+
+                <p>
+
+                    ₱350
+
+                </p>
+
+
+                <button
+                    class="btn small"
+                    onclick="addToCart('BBQ Ribs',350,'')">
+
+                    Add to Cart
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- ========================================
+         PROMO
+    ========================================= -->
+
+    <section class="promo">
+
+
+        <div>
+
+
+            <span class="tag">
+
+                ORDER ONLINE
+
+            </span>
+
+
+            <h2>
+
+                Choose. Add to Cart. Enjoy.
+
+            </h2>
+
+
+            <p>
+
+                Fast and easy online ordering.
+
+            </p>
+
+
+        </div>
+
+
+        <a
+            href="menu.html"
+            class="btn">
+
+            Start Ordering
+
+        </a>
+
+
+    </section>
+
+
+</main>
+
+
+
+
+<!-- ========================================
+     FOOTER
+======================================== -->
+
+<footer>
+
+    © 2026 Aqu'silog • Online Ordering
+
+</footer>
+
+
+
+
+<script src="js/app.js"></script>
+
+
+</body>
+
+</html>

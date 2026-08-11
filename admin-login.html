@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | Aqu'silog</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+
+<body class="admin-login-page">
+
+
+    <div class="admin-login-container">
+
+
+        <!-- LOGO -->
+
+        <div class="admin-login-logo">
+
+            <div class="admin-logo-icon">
+                🍳
+            </div>
+
+            <h1>
+                AQU'SILOG
+            </h1>
+
+            <p>
+                Admin Panel
+            </p>
+
+        </div>
+
+
+
+        <!-- LOGIN BOX -->
+
+        <div class="admin-login-box">
+
+            <span class="tag">
+                ADMIN ACCESS
+            </span>
+
+
+            <h2>
+                Welcome Back
+            </h2>
+
+
+            <p class="login-description">
+                Sign in to manage orders and your menu.
+            </p>
+
+
+
+            <!-- LOGIN FORM -->
+
+            <form id="adminLoginForm">
+
+
+                <!-- USERNAME -->
+
+                <label>
+
+                    Username
+
+                    <input
+                        type="text"
+                        id="adminUsername"
+                        placeholder="Enter username"
+                        autocomplete="username"
+                        required>
+
+                </label>
+
+
+
+                <!-- PASSWORD -->
+
+                <label>
+
+                    Password
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter password"
+                        autocomplete="current-password"
+                        required>
+
+                </label>
+
+
+
+                <!-- ERROR MESSAGE -->
+
+                <p
+                    id="loginError"
+                    class="login-error">
+
+                </p>
+
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="btn full">
+
+                    Login to Admin Panel
+
+                </button>
+
+
+            </form>
+
+
+            <!-- BACK TO WEBSITE -->
+
+            <a
+                href="index.html"
+                class="back-link">
+
+                ← Back to Website
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script>
+
+        // ========================================
+        // ADMIN LOGIN
+        // ========================================
+
+        const adminLoginForm =
+            document.getElementById(
+                "adminLoginForm"
+            );
+
+
+        adminLoginForm.addEventListener(
+            "submit",
+            function(event) {
+
+                event.preventDefault();
+
+
+                const username =
+                    document.getElementById(
+                        "adminUsername"
+                    ).value.trim();
+
+
+                const password =
+                    document.getElementById(
+                        "adminPassword"
+                    ).value;
+
+
+                const loginError =
+                    document.getElementById(
+                        "loginError"
+                    );
+
+
+                // ========================================
+                // ADMIN CREDENTIALS
+                // ========================================
+
+                const ADMIN_USERNAME = "admin";
+
+                const ADMIN_PASSWORD = "admin123";
+
+
+                // ========================================
+                // CHECK LOGIN
+                // ========================================
+
+                if (
+                    username === ADMIN_USERNAME &&
+                    password === ADMIN_PASSWORD
+                ) {
+
+                    // Save admin login
+
+                    localStorage.setItem(
+                        "aqusilogAdminLoggedIn",
+                        "true"
+                    );
+
+
+                    // Go to admin dashboard
+
+                    window.location.href =
+                        "admin.html";
+
+                }
+
+                else {
+
+                    loginError.textContent =
+                        "Incorrect username or password.";
+
+                }
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>
